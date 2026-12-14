@@ -1,0 +1,7 @@
+[{
+  "modid": "mushplayeranalyzer",
+  "name": "Mush Player Analyzer",
+  "description": "Shows INICIANTE / INTERMEDIARIO / PRO above MushMC players.",
+  "version": "${version}",
+  "mcversion": "1.8.9"
+}]

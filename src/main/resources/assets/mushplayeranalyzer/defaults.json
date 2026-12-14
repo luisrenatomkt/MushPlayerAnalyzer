@@ -1,0 +1,47 @@
+{
+  "enabled": true,
+  "serverAddressContains": "mush",
+  "renderDistance": 48,
+  "cacheMinutes": 30,
+  "requestIntervalMillis": 750,
+  "maxConcurrent": 2,
+  "timeoutMillis": 5000,
+  "retryBaseSeconds": 5,
+  "retryMaxSeconds": 300,
+  "notFoundRetrySeconds": 900,
+
+  "_comment": "Field names are UNVERIFIED candidates. Run /mpa dump <nick> and adjust. Thresholds are this mod's own, not official MushMC ranks. Kill fields are always ignored.",
+  "fields": {
+    "wins": ["wins"],
+    "losses": ["losses", "defeats"],
+    "games": ["games_played", "games", "matches", "played"],
+    "level": ["level"],
+    "xp": ["xp", "exp", "experience"],
+    "winstreak": ["best_winstreak", "max_winstreak", "winstreak"]
+  },
+
+  "lobbyMarkers": ["lobby", "online:", "jogadores online"],
+  "activeMarkers": ["restantes", "vivos", "jogadores:", "tempo", "mapa", "fase", "proximo", "próximo", "cama"],
+
+  "modes": {
+    "PVP":       { "enabled": true, "apiKeys": ["pvp", "kitpvp"], "keywords": ["kitpvp", "kit pvp"], "persistent": true },
+    "HG":        { "enabled": true, "apiKeys": ["hg", "hungergames"], "keywords": ["hunger games", "hardcore games", "hg"] },
+    "MINIMUSH":  { "enabled": true, "apiKeys": ["minimush"], "keywords": ["minimush", "mini mush"] },
+    "SKYWARS":   { "enabled": true, "apiKeys": ["skywars", "sky_wars"], "keywords": ["skywars", "sky wars"] },
+    "BEDWARS":   { "enabled": true, "apiKeys": ["bedwars", "bed_wars"], "keywords": ["bedwars", "bed wars"] },
+    "DUELS":     { "enabled": true, "apiKeys": ["duels"], "keywords": ["duels", "duelo"] },
+    "GLADIATOR": { "enabled": true, "apiKeys": ["gladiator"], "keywords": ["gladiator"] },
+    "SOUP":      { "enabled": true, "apiKeys": ["soup", "souppvp"], "keywords": ["soup", "sopa"], "persistent": true },
+    "BRIDGE":    { "enabled": true, "apiKeys": ["bridge", "thebridge"], "keywords": ["the bridge", "bridge"] }
+  },
+
+  "thresholds": {
+    "DEFAULT":  { "minMatches": 20, "proMinMatches": 150, "matches": [75, 400], "winRate": [0.35, 0.65], "wins": [30, 200], "level": [15, 50], "xp": [10000, 100000], "winstreak": [3, 10] },
+    "BEDWARS":  { "minMatches": 20, "proMinMatches": 200, "matches": [80, 500], "winRate": [0.40, 0.70], "wins": [40, 300], "level": [25, 100], "xp": [25000, 250000], "winstreak": [4, 15] },
+    "SKYWARS":  { "minMatches": 25, "proMinMatches": 250, "matches": [100, 600], "winRate": [0.25, 0.55], "wins": [30, 250], "level": [15, 60], "xp": [15000, 150000], "winstreak": [3, 10] },
+    "HG":       { "minMatches": 30, "proMinMatches": 250, "matches": [100, 600], "winRate": [0.07, 0.22], "wins": [10, 80], "level": [15, 50], "xp": [10000, 100000], "winstreak": [2, 5] },
+    "DUELS":    { "minMatches": 30, "proMinMatches": 300, "matches": [100, 800], "winRate": [0.45, 0.70], "wins": [50, 400], "level": [15, 60], "xp": [10000, 120000], "winstreak": [5, 20] },
+    "MINIMUSH": { "minMatches": 20, "proMinMatches": 150, "matches": [60, 350], "winRate": [0.15, 0.40], "wins": [12, 100], "level": [10, 40], "xp": [5000, 60000], "winstreak": [2, 6] },
+    "PVP":      { "minMatches": 20, "proMinMatches": 150, "matches": [75, 400], "winRate": [0.40, 0.65], "wins": [30, 200], "level": [15, 50], "xp": [10000, 100000], "winstreak": [5, 15] }
+  }
+}
